@@ -1,0 +1,234 @@
+body {
+    margin: 0;
+}
+
+h1,
+h2 {
+    margin-bottom: 1rem;
+}
+
+.logo{
+    font-size: x-large;
+    font-weight: 1000;
+}  
+
+
+section {
+    padding: 4rem 2rem;
+    animation: fadeIn 1s ease-in;
+} 
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    background: #609da8;
+    color: white
+} 
+
+
+.nav a {
+    margin-left: 1rem;
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav a:hover {
+    color: rgb(9, 9, 117);
+}
+
+
+
+
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-text {
+    max-width: 1000px;
+    font-size: xx-large;
+}
+
+.hero-img img {
+    width: 250px;
+    border-radius: 50%;
+    margin-top: 2rem;
+}
+
+.highlight {
+    animation:none;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.procont {
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}  
+
+
+
+
+#container1 {
+    height: 289px;
+    width: 65vw;
+    border-radius: 8px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border: 2px whitesmoke;
+    margin-bottom: 20px;
+    background-image: url("project\ 1.jpeg");
+    background-size: contain;
+}  
+
+#container1:hover {
+
+    background-image: url("project\ hover\ 1.jpg");
+    background-size: contain;
+
+}
+
+#container2{
+    height: 289px;
+    width: 65vw;
+    border-radius: 8px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border: 2px whitesmoke;
+    margin-bottom: 20px;
+    background-image: url("project\ 2.jpeg");
+    background-size: contain;
+
+}  
+
+
+#container2:hover{
+
+    background-image: url("project\ hover\ 2.jpeg");
+    background-size: contain;
+}
+
+#container3:hover{
+
+    background-image: url("project\ hover\ 3.jpeg");
+    background-size:cover;
+    background-repeat: no-repeat;
+
+}
+
+
+#container3{
+    height: 289px;
+    width: 65vw;
+    border-radius: 8px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border: 2px whitesmoke;
+    margin-bottom: 20px;
+    background-image: url("project\ 3.jpeg");
+    background-size:cover;
+    background-repeat: no-repeat;
+}  
+
+.card {
+    background: rgb(159, 166, 122);
+    padding: 2rem;
+    text-align: center;
+    border-radius: 8px;
+    transition: box-shadow 0.3s ease;
+} 
+
+.card:hover {
+    box-shadow: 0 16px 32px hsla(283, 78%, 4%, 0.2);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+}  
+
+input,
+textarea {
+    border: 1px solid #e2d9d9;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 7px;
+} 
+
+
+
+.footer {
+    background: #9996d5;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+}
+
+.footer a {
+    color: #b7e8d5;
+    margin: 0 0.5rem;
+    text-decoration: none;
+}
+
+button {
+    background-color: rgb(88, 139, 139);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.Back{
+    margin-left: 92.5%;
+    margin-bottom: 2px;
+} 
+
+
+
+
+
+
+@keyframes colorChange {
+    0% {color: hwb(180 13% 87%);}
+
+    50% {color: hwb(0 91% 5%);}
+
+    75% {color: rgb(51, 67, 35);}
+
+    100% {color: #6cdbe8;}
+}
+
+
+@keyframes fadeIn {
+    from {transform: translateY(20px)}
+
+    to {transform: translateY(0);}
+} 
+
+
+@media (min-width: 768px) {
+  .hero {
+    flex-direction: row;
+    text-align: left;
+    justify-content: space-around;
+  }
+  .hero-img img {
+    margin-top: 0;
+  }
+}
